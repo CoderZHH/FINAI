@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="410" viewBox="0 0 1200 410"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">FinAI — 多模型 AI 加密永续合约模拟交易与评测实验台</title>
+  <desc id="hero-desc">FinAI 项目主视觉：左侧展示项目定位与核心运行指标（5s 双循环调度、5 家大模型、自动执行与人工审阅），右侧展示多模型收益曲线对比 BTC 基准与结构化交易决策流。</desc>
+
+  <defs>
+    <radialGradient id="wash-blue" cx="12%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#DBE7FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#DBE7FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wash-warm" cx="92%" cy="16%" r="42%">
+      <stop offset="0%" stop-color="#FFE7CC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFE7CC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg-canvas" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6F7FA"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F5F7FA"/>
+    </linearGradient>
+    <linearGradient id="deepseek-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4263EB" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4263EB" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="outer-clip">
+      <rect x="0" y="0" width="1200" height="410" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outer-clip)">
+    <!-- Canvas background with FinAI native ambient washes -->
+    <rect x="0" y="0" width="1200" height="410" rx="24" fill="url(#bg-canvas)"/>
+    <rect x="0" y="0" width="1200" height="410" rx="24" fill="url(#wash-blue)"/>
+    <rect x="0" y="0" width="1200" height="410" rx="24" fill="url(#wash-warm)"/>
+    <rect x="1" y="1" width="1198" height="408" rx="23" fill="none" stroke="#E5E7EB" stroke-width="2"/>
+
+    <!-- Left: Identity, Promise & Verified Runtime Capabilities -->
+    <g id="title-block" transform="translate(54, 42)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="336" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+      <circle cx="20" cy="17" r="5" fill="#16A34A"/>
+      <text x="34" y="23" fill="#374151" font-size="16" font-weight="600" letter-spacing="0.8"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">MULTI-MODEL TRADING RUNTIME</text>
+
+      <!-- Display Name + Category Tag -->
+      <text x="0" y="106" fill="#111111" font-size="64" font-weight="800" letter-spacing="-1.5"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">FinAI</text>
+      <rect x="178" y="64" width="218" height="36" rx="10" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.5"/>
+      <text x="287" y="88" text-anchor="middle" fill="#3B5BDB" font-size="19" font-weight="700"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">AI 永续仿真实验台</text>
+
+      <!-- Plain-language value proposition -->
+      <text x="0" y="154" fill="#1F2937" font-size="22" font-weight="500"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">不止生成行情观点——把实时数据、多模型结构化决策、</text>
+      <text x="0" y="188" fill="#1F2937" font-size="22" font-weight="500"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">永续风控执行与 BTC 基准曲线串成完整闭环。</text>
+
+      <!-- Three verified capability pills -->
+      <g transform="translate(0, 224)">
+        <!-- Card 1 -->
+        <rect x="0" y="0" width="178" height="100" rx="14" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+        <text x="18" y="31" fill="#6B7280" font-size="15" font-weight="700" letter-spacing="0.5"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">LOOP</text>
+        <text x="18" y="62" fill="#111111" font-size="22" font-weight="700"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">5s 双循环</text>
+        <text x="18" y="86" fill="#6B7280" font-size="16" font-weight="500"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">盯市 · 自动调度</text>
+
+        <!-- Card 2 -->
+        <rect x="192" y="0" width="182" height="100" rx="14" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+        <text x="210" y="31" fill="#4263EB" font-size="15" font-weight="700" letter-spacing="0.5"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">PROVIDERS</text>
+        <text x="210" y="62" fill="#111111" font-size="22" font-weight="700"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">5 家大模型</text>
+        <text x="210" y="86" fill="#6B7280" font-size="16" font-weight="500"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">统一 LangChain</text>
+
+        <!-- Card 3 -->
+        <rect x="388" y="0" width="184" height="100" rx="14" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+        <text x="406" y="31" fill="#D97706" font-size="15" font-weight="700" letter-spacing="0.5"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">EXECUTION</text>
+        <text x="406" y="62" fill="#111111" font-size="22" font-weight="700"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">自动 / HITL</text>
+        <text x="406" y="86" fill="#6B7280" font-size="16" font-weight="500"
+              font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">Zod 约束 · 人工审阅</text>
+      </g>
+    </g>
+
+    <!-- Right: Project-Native Live Equity & Decision Runtime Card -->
+    <g id="runtime-card" transform="translate(656, 38)">
+      <!-- Subtle soft depth plate -->
+      <rect x="6" y="8" width="490" height="334" rx="18" fill="#0F172A" opacity="0.045"/>
+      <!-- Main card shell -->
+      <rect x="0" y="0" width="490" height="334" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+      <!-- Window top bar -->
+      <circle cx="24" cy="24" r="5" fill="#F87171"/>
+      <circle cx="42" cy="24" r="5" fill="#FBBF24"/>
+      <circle cx="60" cy="24" r="5" fill="#34D399"/>
+      <text x="82" y="29" fill="#6B7280" font-size="16" font-weight="600" letter-spacing="0.6"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">EQUITY CURVE · BTC BENCHMARK</text>
+      <line x1="0" y1="46" x2="490" y2="46" stroke="#F1F5F9" stroke-width="1.5"/>
+
+      <!-- Chart grid & Y-axis -->
+      <g id="chart-grid">
+        <line x1="68" y1="78" x2="470" y2="78" stroke="#F1F5F9" stroke-width="1.2"/>
+        <line x1="68" y1="126" x2="470" y2="126" stroke="#E5E7EB" stroke-width="1.2" stroke-dasharray="4 4"/>
+        <line x1="68" y1="174" x2="470" y2="174" stroke="#F1F5F9" stroke-width="1.2"/>
+
+        <text x="58" y="83" text-anchor="end" fill="#9CA3AF" font-size="15" font-weight="500"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">$10.5k</text>
+        <text x="58" y="131" text-anchor="end" fill="#6B7280" font-size="15" font-weight="600"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">$10.0k</text>
+        <text x="58" y="179" text-anchor="end" fill="#9CA3AF" font-size="15" font-weight="500"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">$9.5k</text>
+      </g>
+
+      <!-- Animated Layer: BTC Benchmark dashed curve -->
+      <g id="curve-btc">
+        <path d="M 74 126 C 116 122, 146 134, 188 128 C 228 122, 262 138, 306 130 C 336 124, 358 132, 376 126"
+              fill="none" stroke="#F7931A" stroke-width="2.6" stroke-dasharray="7 5" stroke-linecap="round"/>
+        <circle cx="376" cy="126" r="5" fill="#F7931A"/>
+        <rect x="388" y="114" width="88" height="24" rx="12" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1.2"/>
+        <text x="432" y="131" text-anchor="middle" fill="#C2410C" font-size="15" font-weight="700"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">BTC</text>
+      </g>
+
+      <!-- Animated Layer: Qwen purple curve -->
+      <g id="curve-qwen">
+        <path d="M 74 126 C 116 130, 150 146, 192 142 C 236 138, 272 158, 316 150 C 344 145, 360 162, 376 158"
+              fill="none" stroke="#7C3AED" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="376" cy="158" r="5" fill="#7C3AED"/>
+        <rect x="388" y="146" width="88" height="24" rx="12" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.2"/>
+        <text x="432" y="163" text-anchor="middle" fill="#6D28D9" font-size="15" font-weight="700"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Qwen</text>
+      </g>
+
+      <!-- Animated Layer: DeepSeek primary blue curve -->
+      <g id="curve-deepseek">
+        <path d="M 74 126 C 116 118, 152 106, 194 110 C 238 114, 274 88, 318 84 C 346 81, 362 74, 376 72 L 376 184 L 74 184 Z"
+              fill="url(#deepseek-area)"/>
+        <path d="M 74 126 C 116 118, 152 106, 194 110 C 238 114, 274 88, 318 84 C 346 81, 362 74, 376 72"
+              fill="none" stroke="#4263EB" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="376" cy="72" r="5.5" fill="#4263EB"/>
+        <rect x="388" y="60" width="88" height="24" rx="12" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2"/>
+        <text x="432" y="77" text-anchor="middle" fill="#3B5BDB" font-size="14.5" font-weight="700"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">DeepSeek</text>
+      </g>
+
+      <!-- Decision Stream Divider -->
+      <line x1="20" y1="200" x2="470" y2="200" stroke="#F1F5F9" stroke-width="1.5"/>
+
+      <!-- Animated Layer: Decision Card 1 (Auto Execution) -->
+      <g id="decision-card-1" transform="translate(20, 214)">
+        <rect x="0" y="0" width="450" height="46" rx="12" fill="#111111"/>
+        <circle cx="22" cy="23" r="5" fill="#4ADE80"/>
+        <text x="38" y="29" fill="#FFFFFF" font-size="18" font-weight="600"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">DeepSeek · buy_to_enter BTC 5x</text>
+        <rect x="378" y="10" width="58" height="26" rx="8" fill="#14532D"/>
+        <text x="407" y="28" text-anchor="middle" fill="#86EFAC" font-size="15" font-weight="700"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">AUTO</text>
+      </g>
+
+      <!-- Animated Layer: Decision Card 2 (HITL Review) -->
+      <g id="decision-card-2" transform="translate(20, 270)">
+        <rect x="0" y="0" width="450" height="46" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+        <circle cx="22" cy="23" r="5" fill="#F59E0B"/>
+        <text x="38" y="29" fill="#1F2937" font-size="18" font-weight="600"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Claude · close ETH · Zod JSON</text>
+        <rect x="378" y="10" width="58" height="26" rx="8" fill="#FEF3C7"/>
+        <text x="407" y="28" text-anchor="middle" fill="#B45309" font-size="15" font-weight="700"
+              font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">HITL</text>
+      </g>
+    </g>
+  </g>
+</svg>

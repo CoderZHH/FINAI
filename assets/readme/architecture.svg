@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="370" viewBox="0 0 1200 370"
+     role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">FinAI 系统分层架构图</title>
+  <desc id="arch-desc">展示 Next.js 16 Web 层、PostgreSQL 单一事实源数据层、独立 Node.js Worker 调度层，以及 Binance 行情接口与 5 家大模型供应商之间的交互关系。</desc>
+
+  <rect x="0" y="0" width="1200" height="370" rx="22" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="52" y="42" fill="#6B7280" font-size="16" font-weight="600" letter-spacing="1"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">SYSTEM ARCHITECTURE</text>
+  <text x="52" y="76" fill="#111111" font-size="28" font-weight="800"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">Web 与 Worker 解耦架构 · 单一 PostgreSQL 事实源</text>
+
+  <!-- Column 1: Web Layer -->
+  <g transform="translate(52, 102)">
+    <rect x="0" y="0" width="320" height="236" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="18" y="18" width="134" height="28" rx="8" fill="#111111"/>
+    <text x="85" y="37" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">WEB · NEXT.JS</text>
+    <text x="18" y="78" fill="#111111" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">前端大盘与同源 API</text>
+
+    <rect x="18" y="96" width="284" height="38" rx="10" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="1"/>
+    <text x="32" y="121" fill="#374151" font-size="18" font-weight="500"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">ECharts 权益曲线 · SWR 5s 轮询</text>
+
+    <rect x="18" y="142" width="284" height="38" rx="10" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="1"/>
+    <text x="32" y="167" fill="#374151" font-size="18" font-weight="500"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">多用户隔离 · Guest 只读镜像</text>
+
+    <rect x="18" y="188" width="284" height="38" rx="10" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="1"/>
+    <text x="32" y="213" fill="#374151" font-size="18" font-weight="500"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">SSE 日志流 · HITL 改单审批</text>
+  </g>
+
+  <!-- Bidirectional Arrow Web <-> DB -->
+  <polygon points="382,180 373,186 382,192" fill="#4263EB"/>
+  <line x1="381" y1="186" x2="411" y2="186" stroke="#4263EB" stroke-width="2.2"/>
+  <polygon points="409,180 419,186 409,192" fill="#4263EB"/>
+  <text x="396" y="172" text-anchor="middle" fill="#4263EB" font-size="15" font-weight="700"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">SQL</text>
+
+  <!-- Column 2: PostgreSQL -->
+  <g transform="translate(420, 102)">
+    <rect x="0" y="0" width="284" height="236" rx="16" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="2"/>
+    <rect x="18" y="18" width="170" height="28" rx="8" fill="#3B5BDB"/>
+    <text x="103" y="37" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">POSTGRES / NEON</text>
+    <text x="18" y="78" fill="#111111" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">唯一状态与审计库</text>
+
+    <rect x="18" y="96" width="248" height="38" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1"/>
+    <text x="32" y="121" fill="#1F2937" font-size="18" font-weight="500"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">账户 · 持仓 · 成交 · 权益时序</text>
+
+    <rect x="18" y="142" width="248" height="38" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1"/>
+    <text x="32" y="167" fill="#1F2937" font-size="18" font-weight="500"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">Prompt · CoT · 待审队列</text>
+
+    <rect x="18" y="188" width="248" height="38" rx="10" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1"/>
+    <text x="32" y="213" fill="#1F2937" font-size="18" font-weight="500"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">咨询锁防重入（无需 Redis）</text>
+  </g>
+
+  <!-- Bidirectional Arrow DB <-> Worker -->
+  <polygon points="714,180 705,186 714,192" fill="#4263EB"/>
+  <line x1="713" y1="186" x2="743" y2="186" stroke="#4263EB" stroke-width="2.2"/>
+  <polygon points="741,180 751,186 741,192" fill="#4263EB"/>
+  <text x="728" y="172" text-anchor="middle" fill="#4263EB" font-size="15" font-weight="700"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">SQL</text>
+
+  <!-- Column 3: Worker + External Providers -->
+  <g transform="translate(752, 102)">
+    <!-- Worker box -->
+    <rect x="0" y="0" width="396" height="122" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="18" y="16" width="166" height="28" rx="8" fill="#16A34A"/>
+    <text x="101" y="35" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">NODE.JS WORKER</text>
+    <text x="18" y="74" fill="#111111" font-size="21" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">双循环调度 · 盯市强平与 ADL</text>
+    <text x="18" y="102" fill="#4B5563" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">Market Loop 5s · Dispatch Loop 5s</text>
+
+    <!-- Arrows down to External Services -->
+    <line x1="96" y1="122" x2="96" y2="144" stroke="#64748B" stroke-width="2.2"/>
+    <polygon points="90,142 96,153 102,142" fill="#64748B"/>
+    <line x1="300" y1="122" x2="300" y2="144" stroke="#64748B" stroke-width="2.2"/>
+    <polygon points="294,142 300,153 306,142" fill="#64748B"/>
+
+    <!-- External 1: Binance -->
+    <rect x="0" y="154" width="192" height="82" rx="14" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1.5"/>
+    <text x="16" y="186" fill="#C2410C" font-size="19" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">Binance 行情</text>
+    <text x="16" y="216" fill="#7C2D12" font-size="17"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">K 线 · 资金费 · 容灾</text>
+
+    <!-- External 2: LLM Providers -->
+    <rect x="204" y="154" width="192" height="82" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.5"/>
+    <text x="220" y="186" fill="#6D28D9" font-size="19" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">5 家大模型</text>
+    <text x="220" y="216" fill="#4C1D95" font-size="17"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">DeepSeek · GPT 等</text>
+  </g>
+</svg>

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="436" viewBox="0 0 1200 436"
+     role="img" aria-labelledby="loop-title loop-desc">
+  <title id="loop-title">FinAI 决策与仿真执行闭环</title>
+  <desc id="loop-desc">展示 FinAI 从 Binance 市场同步、提示词上下文装填、多模型四层结构化决策、自动执行或人工审阅分流、永续合约风控账本清算，到实时权益大盘与 BTC 基准对照的 6 步闭环。</desc>
+
+  <!-- Outer clean container -->
+  <rect x="0" y="0" width="1200" height="436" rx="22" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="52" y="42" fill="#6B7280" font-size="16" font-weight="600" letter-spacing="1"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">DECISION &amp; EXECUTION LOOP</text>
+  <text x="52" y="76" fill="#111111" font-size="28" font-weight="800"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">从行情采集到强平清算的 6 步自治闭环</text>
+  <rect x="920" y="34" width="228" height="34" rx="17" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="940" cy="51" r="5" fill="#16A34A"/>
+  <text x="954" y="57" fill="#374151" font-size="16" font-weight="600"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">PG Advisory Lock</text>
+
+  <!-- Row 1: Steps 01 -> 02 -> 03 -> 04 -->
+  <!-- Step 01 -->
+  <g transform="translate(52, 102)">
+    <rect x="0" y="0" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="24" cy="28" r="6" fill="#F7931A"/>
+    <text x="38" y="34" fill="#6B7280" font-size="16" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">01 · MARKET</text>
+    <text x="20" y="66" fill="#111111" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">行情与指标同步</text>
+    <text x="20" y="94" fill="#4B5563" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">1m/4h K 线 · 指标 · 资金费</text>
+  </g>
+
+  <!-- Arrow 01 -> 02 -->
+  <line x1="300" y1="159" x2="324" y2="159" stroke="#64748B" stroke-width="2.2"/>
+  <polygon points="322,153 333,159 322,165" fill="#64748B"/>
+
+  <!-- Step 02 -->
+  <g transform="translate(334, 102)">
+    <rect x="0" y="0" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="24" cy="28" r="6" fill="#4263EB"/>
+    <text x="38" y="34" fill="#6B7280" font-size="16" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">02 · CONTEXT</text>
+    <text x="20" y="66" fill="#111111" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">动态提示词装填</text>
+    <text x="20" y="94" fill="#4B5563" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">{token} 注入 · 账户与持仓</text>
+  </g>
+
+  <!-- Arrow 02 -> 03 -->
+  <line x1="582" y1="159" x2="606" y2="159" stroke="#64748B" stroke-width="2.2"/>
+  <polygon points="604,153 615,159 604,165" fill="#64748B"/>
+
+  <!-- Step 03 -->
+  <g transform="translate(616, 102)">
+    <rect x="0" y="0" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="24" cy="28" r="6" fill="#7C3AED"/>
+    <text x="38" y="34" fill="#6B7280" font-size="16" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">03 · DECISION</text>
+    <text x="20" y="66" fill="#111111" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">多模型结构化决策</text>
+    <text x="20" y="94" fill="#4B5563" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">Zod 四层解析 · 提取 CoT</text>
+  </g>
+
+  <!-- Arrow 03 -> 04 -->
+  <line x1="864" y1="159" x2="888" y2="159" stroke="#64748B" stroke-width="2.2"/>
+  <polygon points="886,153 897,159 886,165" fill="#64748B"/>
+
+  <!-- Step 04 -->
+  <g transform="translate(898, 102)">
+    <rect x="0" y="0" width="250" height="114" rx="14" fill="#111111"/>
+    <circle cx="24" cy="28" r="6" fill="#4ADE80"/>
+    <text x="38" y="34" fill="#9CA3AF" font-size="16" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">04 · GATE</text>
+    <text x="20" y="66" fill="#FFFFFF" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">审阅开关与暂停保护</text>
+    <text x="20" y="94" fill="#D1D5DB" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">自动执行 或 HITL 待审</text>
+  </g>
+
+  <!-- Two cleanly separated routing lanes (zero crossing / zero overlap) -->
+  <!-- Upper Lane (y=240): HITL path from Step 04 left-bottom (x=955) to HITL card (x=213) -->
+  <path d="M 955 216 L 955 240 L 213 240 L 213 288" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="7 4"/>
+  <polygon points="207,285 213,296 219,285" fill="#D97706"/>
+  <rect x="440" y="227" width="184" height="26" rx="13" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="532" y="245" text-anchor="middle" fill="#B45309" font-size="15.5" font-weight="700"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">开启人工审阅 (HITL)</text>
+
+  <!-- Lower Lane (y=270): Auto path from Step 04 right-bottom (x=1082) to Step 05 (x=596) -->
+  <path d="M 1082 216 L 1082 270 L 596 270 L 596 288" fill="none" stroke="#4263EB" stroke-width="2.2"/>
+  <polygon points="590,285 596,296 602,285" fill="#4263EB"/>
+  <rect x="774" y="257" width="148" height="26" rx="13" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <text x="848" y="275" text-anchor="middle" fill="#3B5BDB" font-size="15.5" font-weight="700"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">自动放行 (Auto)</text>
+
+  <!-- Row 2: HITL Queue -> Step 05 Execution -> Step 06 Dashboard -->
+  <!-- HITL Card -->
+  <g transform="translate(52, 298)">
+    <rect x="0" y="0" width="322" height="110" rx="14" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+    <text x="20" y="32" fill="#B45309" font-size="16" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">HITL · HUMAN REVIEW</text>
+    <text x="20" y="64" fill="#111111" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">人工策略确认队列</text>
+    <text x="20" y="92" fill="#78350F" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">可编辑决策 JSON 后批准或驳回</text>
+  </g>
+
+  <!-- Arrow HITL -> Step 05 -->
+  <line x1="374" y1="353" x2="408" y2="353" stroke="#D97706" stroke-width="2.2"/>
+  <polygon points="406,347 417,353 406,359" fill="#D97706"/>
+
+  <!-- Step 05 -->
+  <g transform="translate(418, 298)">
+    <rect x="0" y="0" width="356" height="110" rx="14" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="2"/>
+    <text x="20" y="32" fill="#3B5BDB" font-size="16" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">05 · PERP LEDGER</text>
+    <text x="20" y="64" fill="#111111" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">永续合约仿真执行与清算</text>
+    <text x="20" y="92" fill="#4B5563" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">全/逐仓保证金 · 8h 资金费 · 强平/ADL</text>
+  </g>
+
+  <!-- Arrow Step 05 -> Step 06 -->
+  <line x1="774" y1="353" x2="808" y2="353" stroke="#4263EB" stroke-width="2.2"/>
+  <polygon points="806,347 817,353 806,359" fill="#4263EB"/>
+
+  <!-- Step 06 -->
+  <g transform="translate(818, 298)">
+    <rect x="0" y="0" width="330" height="110" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="20" y="32" fill="#16A34A" font-size="16" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">06 · OBSERVABILITY</text>
+    <text x="20" y="64" fill="#111111" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">实时大盘与基准对照</text>
+    <text x="20" y="92" fill="#4B5563" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif">权益曲线 vs BTC · Prompt/CoT 审计</text>
+  </g>
+</svg>

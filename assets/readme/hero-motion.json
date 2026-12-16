@@ -1,0 +1,44 @@
+{
+  "width": 1200,
+  "fps": 30,
+  "duration": 5.2,
+  "colors": 256,
+  "dither": "none",
+  "clip_to_base_alpha": true,
+  "max_size_mb": 2.0,
+  "reveals": [
+    {
+      "id": "curve-btc",
+      "axis": "x",
+      "start": 0.2,
+      "end": 1.15,
+      "exit": { "start": 4.25, "end": 5.1 }
+    },
+    {
+      "id": "curve-qwen",
+      "axis": "x",
+      "start": 0.32,
+      "end": 1.28,
+      "exit": { "start": 4.25, "end": 5.1 }
+    },
+    {
+      "id": "curve-deepseek",
+      "axis": "x",
+      "start": 0.44,
+      "end": 1.4,
+      "exit": { "start": 4.25, "end": 5.1 }
+    }
+  ],
+  "layers": [
+    {
+      "id": "decision-card-1",
+      "enter": { "start": 0.85, "end": 1.55, "from": [0, 22] },
+      "exit": { "start": 4.3, "end": 5.12, "to": [0, 14] }
+    },
+    {
+      "id": "decision-card-2",
+      "enter": { "start": 1.05, "end": 1.72, "from": [0, 22] },
+      "exit": { "start": 4.3, "end": 5.12, "to": [0, 14] }
+    }
+  ]
+}
